@@ -142,26 +142,26 @@ aliases:
 ## 지은이와 옮긴이 {#authors}
 
 ```{=html}
-<div class="authors">
+<div class="authors-wrap"><div class="authors">
   <section class="author">
     <p class="author-role">지은이</p>
     <p class="author-name">Matheus Facure</p>
-    <p class="author-desc">브라질 핀테크 Nubank의 경제학자이자 데이터 과학자로, 신용카드와 대출, 마케팅 문제에 인과추론을 적용해 왔습니다. 이 책을 누구나 무료로 볼 수 있게 공개했고, 이후 『Causal Inference in Python』(O'Reilly, 2023)을 썼습니다.</p>
+    <p class="author-desc">브라질 핀테크 Nubank의 경제학자이자 데이터 과학자입니다. 이 책을 누구나 무료로 볼 수 있게 공개했고, 『Causal Inference in Python』(O'Reilly, 2023)을 썼습니다.</p>
     <p class="author-links"><a href="https://matheusfacure.github.io/python-causality-handbook/landing-page.html">원서</a><a href="https://github.com/matheusfacure">GitHub</a></p>
   </section>
   <section class="author author-tr">
     <p class="author-role">옮긴이</p>
     <p class="author-name">신진수</p>
-    <p class="author-desc">크래프톤 시니어 데이터 분석가로 크리에이터 생태계 분석과 마케팅 효과 측정을 맡고 있습니다. 가짜연구소 이사로 인과추론팀을 이끌고 있으며, 『실무로 통하는 인과추론 with 파이썬』(한빛미디어) 번역을 주도했습니다. Korea Business Experimentation Symposium(KBES)과 데이터 포럼처럼 학계와 산업을 잇는 자리도 함께 만들고 있습니다.</p>
+    <p class="author-desc">크래프톤 시니어 데이터 분석가이자 가짜연구소 이사로, 인과추론팀을 이끌고 있습니다. 『실무로 통하는 인과추론 with 파이썬』(한빛미디어) 번역을 주도했고, KBES와 데이터 포럼처럼 학계와 산업을 잇는 자리를 함께 만듭니다.</p>
     <p class="author-links"><a href="https://www.linkedin.com/in/jinsoo-shin-436060162/">LinkedIn</a><a href="https://github.com/jsshin2022">GitHub</a><a href="https://causalinferencelab.github.io/article.html#brave-true-webbook-01">번역 노트</a></p>
   </section>
-  <section class="author author-team">
+  <section class="author">
     <p class="author-role">함께 옮긴 사람들</p>
     <p class="author-name">가짜연구소 인과추론팀</p>
-    <p class="author-desc">데이터 분석가, 데이터 과학자, 연구자가 모인 팀입니다. 2022년부터 가짜연구소 4기에서 6기에 걸쳐 스터디를 하며 이 책을 처음 옮겼고, 이번 개정까지 함께했습니다.</p>
+    <p class="author-desc">데이터 분석가, 데이터 과학자, 연구자가 모인 팀입니다. 2022년부터 가짜연구소 4기에서 6기까지 스터디를 하며 이 책을 처음 옮겼고, 이번 개정까지 함께했습니다.</p>
     <p class="author-links"><a href="https://causalinferencelab.github.io/#contrib">함께한 사람들</a><a href="https://github.com/CausalInferenceLab/Causal-Inference-with-Python/graphs/contributors">기여자</a></p>
   </section>
-</div>
+</div></div>
 
 <script type="application/ld+json">
 {

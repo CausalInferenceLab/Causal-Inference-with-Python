@@ -46,7 +46,7 @@ book:
         <span class="brand-divider"></span>
         <img class="brand-causal" src="assets/causal-lab-mark.png" alt="인과추론팀 Causal-Lab">
       </a>
-      <a class="sidebar-credit" href="index.html#authors">Matheus Facure 지음 · 신진수 외 옮김</a>
+      <a class="sidebar-credit" href="index.html#authors">Matheus Facure 지음 · 가짜연구소 인과추론팀 옮김</a>
   page-footer:
     left: "[Matheus Facure](https://matheusfacure.github.io/python-causality-handbook/landing-page.html) 지음 · [신진수](index.html#authors)와 [가짜연구소](https://pseudo-lab.com/) 인과추론팀 옮김"
     center:
