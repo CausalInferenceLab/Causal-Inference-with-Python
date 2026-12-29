@@ -108,6 +108,7 @@ format:
     theme:
       light: [cosmo, styles.scss]
       dark: [cosmo, styles.scss, styles-dark.scss]
+    canonical-url: true
     toc: true
     toc-depth: 2
     toc-title: 이 장의 내용

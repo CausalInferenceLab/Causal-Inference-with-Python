@@ -2,6 +2,8 @@
 title-block-style: none
 aliases:
   - landing-page.html
+  - genindex.html
+  - search.html
 ---
 
 ```{=html}

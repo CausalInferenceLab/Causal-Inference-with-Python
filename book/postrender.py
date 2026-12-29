@@ -108,7 +108,7 @@ def page_title(raw):
 def build_index():
     entries = []
     for path in sorted(OUT.glob("*.html")):
-        if path.name in ("404.html", "search.html", "landing-page.html"):
+        if path.name in ("404.html", "search.html", "landing-page.html", "genindex.html"):
             continue
         raw = path.read_text(encoding="utf-8")
         if "quarto-document-content" not in raw:
